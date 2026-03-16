@@ -144,3 +144,6 @@ If no category fits, invent a new lowercase-hyphenated slug on line 1."
 
 # Copy YouTube transcript to clipboard
 alias yt-transcript='~/.local/bin/yt-transcript-venv/bin/python3 ~/.local/bin/yt-transcript.py --use-clipboard'
+
+# Download YouTube audio as MP3
+yt-mp3() { url=${1:-$(xclip -selection clipboard -o)}; yt-dlp --convert-subs srt --sub-langs "en.*" --cookies-from-browser brave --extractor-args "youtube:player_client=android" -x --audio-format mp3 "$url"; }
