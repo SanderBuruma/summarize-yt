@@ -13,11 +13,13 @@ YouTube video summaries organized by category and subcategory.
 
 ## Setup
 
-Add the `summarize-yt` function to your `~/.bashrc` (see the function source for the full implementation). A minimal alias to quickly open the summary collection:
+Add this to your `~/.bashrc`:
 
 ```bash
-alias syt='cd ~/summarize-yt'
+source ~/summarize-yt/summarize-yt.bashrc
 ```
+
+The full function definitions are in `summarize-yt.bashrc`.
 
 ## How it works
 
