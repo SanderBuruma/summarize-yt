@@ -11,6 +11,14 @@ YouTube video summaries organized by category and subcategory.
   metadata.md   — Video metadata (title, channel, date, duration)
 ```
 
+## Setup
+
+Add the `summarize-yt` function to your `~/.bashrc` (see the function source for the full implementation). A minimal alias to quickly open the summary collection:
+
+```bash
+alias syt='cd ~/summarize-yt'
+```
+
 ## How it works
 
 The `summarize-yt` bash function (in `~/.bashrc`):
